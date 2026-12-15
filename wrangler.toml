@@ -1,12 +1,10 @@
-name = "et989"
-main = "_worker.js"
+name = "et989b"
+pages_build_output_dir = "."
 compatibility_date = "2025-11-04"
-keep_vars = true
 
 [[kv_namespaces]]
 binding = "KV"
 id = "0f779950ff474bc8aaf2ce4a80ff8cd1"
-
 
 
 
