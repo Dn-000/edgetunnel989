@@ -3,6 +3,13 @@ main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
 
+[vars]
+ADMIN = "Tj989Edge2026"
+KEY = "tj989sub"
+
+[observability.logs]
+enabled = true
+
 [assets]
 directory = "."
 binding = "ASSETS"
@@ -11,12 +18,3 @@ run_worker_first = true
 [[kv_namespaces]]
 binding = "KV"
 id = "0f779950ff474bc8aaf2ce4a80ff8cd1"
-
-
-
-
-
-
-
-
-
